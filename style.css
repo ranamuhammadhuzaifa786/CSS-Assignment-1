@@ -1,0 +1,607 @@
+#Heading {
+ font-weight: bolder;
+    font-size: 40px;
+    font-display: block;
+    color: #393d5c;
+ 
+}
+
+#Hydrogen {
+    background-color: #38763c;
+    font-size: 10px;
+}
+
+#Helium {
+    background-color:#be242d;
+     font-size: 10px;
+}
+
+#Lithium {
+    background-color: #929110;
+     font-size: 10px;
+}
+
+#Beryllium {
+    background-color: #0979a8;
+     font-size: 10px;
+}
+
+#Boron {
+    background-color: #63bd34;
+     font-size: 10px;
+}
+
+#Carbon {
+    background-color: #0e3e0f;
+     font-size: 10px;
+}
+
+#Nitrogen {
+    background-color: #0e3e0f;
+     font-size: 10px;
+}
+
+#Oxygen {
+    background-color: #0e3e0f;
+     font-size: 10px;
+}
+
+#Fluorine {
+    background-color: #0e3e0f;
+     font-size: 10px;
+}
+
+#Neon {
+    background-color: #be242d;
+     font-size: 10px;
+}
+
+#Sodium {
+    background-color:#a7a824;
+     font-size: 10px;
+}
+
+#Magnesium {
+    background-color: #066691;
+     font-size: 10px;
+}
+
+#Aluminum {
+    background-color: #f85747;
+     font-size: 10px;
+}
+
+#Silicon {
+    background-color: #62bc35;
+     font-size: 10px;
+}
+
+#Phosphorus {
+    background-color: #0e3e0f;
+     font-size: 10px;
+}
+
+#Sulfur {
+    background-color: #0e3e0f;
+     font-size: 10px;
+}
+
+#Chlorine {
+    background-color: #0e3e0f;
+     font-size: 10px;
+}
+
+#Argon {
+    background-color: #be242d;
+     font-size: 10px;
+}
+
+#Potassium {
+    background-color: #a3a623;
+     font-size: 10px;
+}
+
+#Calcium {
+    background-color: #1178ac;
+     font-size: 10px;
+}
+
+#Scandium {
+    background-color: #1d83ca;
+     font-size: 10px;
+}
+
+#Titanium {
+    background-color: #2799cb;
+     font-size: 10px;
+}
+
+#Vanadium {
+    background-color: #177dc2;
+     font-size: 10px;
+}
+
+#Chromium {
+    background-color: #1a81c6;
+     font-size: 10px;
+}
+
+#Manganese {
+    background-color: #1785c4;
+     font-size: 10px;
+}
+
+
+#Iron {
+    background-color: #1981bc;
+     font-size: 10px;
+}
+
+
+#Cobalt {
+    background-color: #278ed3;
+     font-size: 10px;
+}
+
+#Nickel {
+    background-color: #1983c3;
+     font-size: 10px;
+}
+
+
+#Copper {
+    background-color: #2877ac;
+     font-size: 10px;
+}
+
+#Zinc {
+    background-color: #2478bd;
+     font-size: 10px;
+}
+
+#Gallium {
+    background-color: #f44737;
+     font-size: 10px;
+}
+
+#Germanium {
+    background-color: #65bd38; 
+    font-size: 10px;
+}
+
+#Arsenic {
+    background-color: #64be38;
+     font-size: 10px;
+}
+
+#Selenium {
+    background-color: #0e3e0f;
+     font-size: 10px;
+}
+
+
+#Bromine {
+    background-color: #0e3e0f;
+     font-size: 10px;
+}
+
+
+#Krypton {
+    background-color: #c01a27;
+     font-size: 10px;
+}
+
+#Rubidium {
+    background-color: #999912;
+     font-size: 10px;
+}
+
+#Strontium {
+    background-color: #0b6691;
+     font-size: 10px;
+}
+
+#Yttrium {
+    background-color: #1a7ec0;
+     font-size: 10px;
+}
+
+#Zirconium {
+    background-color: #2798cb;
+     font-size: 10px;
+}
+
+#Niobium {
+    background-color: #177dc2;
+     font-size: 10px;
+}
+
+#Molybdenum {
+    background-color: #1a81c6;
+     font-size: 10px;
+}
+
+
+#Technetium {
+    background-color: #1785c4;
+     font-size: 10px;
+}
+
+#Ruthenium {
+    background-color: #1981bc;
+     font-size: 10px;
+}
+
+#Rhodium {
+    background-color: #278ed3;
+     font-size: 10px;
+}
+
+#Palladium {
+    background-color: #1983c3;
+     font-size: 10px;
+}
+
+#Silver {
+    background-color: #2877ac;
+     font-size: 10px;
+}
+
+#Cadmium {
+    background-color: #2478bd;
+     font-size: 10px;
+}
+
+#Indium {
+    background-color: #f44737;
+     font-size: 10px;
+}
+
+#Tin {
+    background-color: #65bd38;
+     font-size: 10px;
+}
+
+#Antimony {
+    background-color: #64be38;
+     font-size: 10px;
+}
+
+#Tellurium {
+    background-color: #3b893c;
+     font-size: 10px;
+}
+
+#Iodine {
+    background-color: #0e3e0f;
+     font-size: 10px;
+}
+
+#Xenon {
+    background-color: #c01a27;
+     font-size: 10px;
+}
+
+#Cesium {
+    background-color: #999912;
+     font-size: 10px;
+}
+
+#Barium {
+    background-color: #0b6691;
+     font-size: 10px;
+}
+
+#Lanthanum {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Hafnium {
+    background-color: #2798cb;
+     font-size: 10px;
+}
+
+#Tantalum {
+    background-color: #177dc2;
+     font-size: 10px;
+}
+
+#Tungsten {
+    background-color: #1a81c6;
+     font-size: 10px;
+}
+
+#Rhenium {
+    background-color: #1785c4;
+     font-size: 10px;
+}
+
+#Osmium {
+    background-color: #1981bc;
+     font-size: 10px;
+}
+
+#Iridium {
+    background-color: #278ed3;
+     font-size: 10px;
+}
+
+#Platinum {
+    background-color: #1983c3;
+     font-size: 10px;
+}
+
+
+#Gold {
+    background-color: #2877ac;
+     font-size: 10px;
+}
+
+
+#Mercury {
+    background-color: #2478bd;
+     font-size: 10px;
+}
+
+#Thallium {
+    background-color: #f44737;
+     font-size: 10px;
+}
+
+#Lead {
+    background-color: #f44737;
+     font-size: 10px;
+}
+
+#Bismuth {
+    background-color: #f44737;
+     font-size: 10px;
+}
+
+#Polonium {
+    background-color: #f44737;
+     font-size: 10px;
+}
+
+#Astatine {
+    background-color: #f44737;
+     font-size: 10px;
+}
+
+#Radon {
+    background-color: #c01a27;
+     font-size: 10px;
+}
+
+#Francium {
+    background-color: #999912;
+     font-size: 10px;
+}
+
+#Radium {
+    background-color: #0b6691;
+     font-size: 10px;
+}
+
+#Actinium {
+    background-color: #1a7ec0;
+     font-size: 10px;
+}
+
+#Rutherfordium {
+    background-color: #2798cb;
+     font-size: 10px;
+}
+
+#Dubnium {
+    background-color: #177dc2;
+     font-size: 10px;
+}
+
+#Seaborgium {
+    background-color: #1a81c6;
+     font-size: 10px;
+}
+
+#Bohrium {
+    background-color: #1785c4;
+     font-size: 10px;
+}
+
+#Hassium {
+    background-color: #1981bc;
+     font-size: 10px;
+}
+
+#Meitnerium {
+    background-color: #2c3643;
+     font-size: 10px;
+}
+
+#Darmstadtium {
+    background-color: #2c3643;
+     font-size: 10px;
+}
+
+#Roentgenium {
+    background-color: #2c3643;
+     font-size: 10px;
+}
+
+#Copernicium {
+    background-color: #2c3643;
+     font-size: 10px;
+}
+
+#Nihonium {
+    background-color: #2c3643;
+     font-size: 10px;
+}
+
+#Flerovium {
+    background-color: #2c3643;
+     font-size: 10px;
+}
+
+#Moscovium {
+    background-color: #2c3643;
+     font-size: 10px;
+}
+
+#Livermorium {
+    background-color: #2c3643;
+     font-size: 10px;
+}
+
+#Tennessine {
+    background-color: #2c3643;
+     font-size: 10px;
+}
+
+#Oganesson {
+    background-color: #2c3643;
+     font-size: 10px;
+}
+
+#Cerium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Praseodymium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Neodymium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Promethium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Samarium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Europium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Gadolinium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Terbium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Dysprosium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Holmium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Erbium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Thulium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Ytterbium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Lutetium {
+    background-color: #aeb6bd;
+     font-size: 10px;
+}
+
+#Thorium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Protactinium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Uranium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Neptunium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Plutonium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Americium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Curium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Berkelium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Californium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Einsteinium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Fermium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Mendelevium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Nobelium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+#Lawrencium {
+    background-color: #fa4a2d;
+     font-size: 10px;
+}
+
+
